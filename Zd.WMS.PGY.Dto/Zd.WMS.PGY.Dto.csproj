@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{AC3DCD0C-CDDD-4F66-BB93-448C8F98AC11}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Zd.WMS.PGY.Dto</RootNamespace>
+    <AssemblyName>Zd.WMS.PGY.Dto</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\WebSite\bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\packages\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssistantDataDetailOutput.cs" />
+    <Compile Include="AssistantDataDetailQuery.cs" />
+    <Compile Include="BillTypeData.cs" />
+    <Compile Include="BOS\EquipmentQuery.cs" />
+    <Compile Include="BOS\EquipmentOutput.cs" />
+    <Compile Include="BOS\SaleOutStockOutput.cs" />
+    <Compile Include="BOS\SaleOutStockInput.cs" />
+    <Compile Include="BOS\SFCOperationPlanningControlType.cs" />
+    <Compile Include="BOS\SFCOperationPlanningFullOutput.cs" />
+    <Compile Include="BOS\SFCOperationPlanningFullQuery.cs" />
+    <Compile Include="BOS\SFCOperationPlanningOutput.cs" />
+    <Compile Include="BOS\SFCOperationPlanningQuery.cs" />
+    <Compile Include="BOS\SFCOperationReportEntityOutput.cs" />
+    <Compile Include="BOS\SFCOperationReportInput.cs" />
+    <Compile Include="BOS\SFCOptRptParamOutput.cs" />
+    <Compile Include="BOS\StockAndStockLocValOutput.cs" />
+    <Compile Include="DataCapture\ApiSuccessResponse.cs" />
+    <Compile Include="DataCapture\DeviceCategoryDto.cs" />
+    <Compile Include="DataCapture\DeviceDto.cs" />
+    <Compile Include="DataCapture\ProcessEpParamDto.cs" />
+    <Compile Include="DataCapture\DeviceStatusDto.cs" />
+    <Compile Include="DataCapture\ProcessDto.cs" />
+    <Compile Include="DataCapture\ExceptionRecordDto.cs" />
+    <Compile Include="DataCapture\ProductDto.cs" />
+    <Compile Include="DCM\MQServerOutput.cs" />
+    <Compile Include="DCM\OperateData.cs" />
+    <Compile Include="DCM\PrintMQ.cs" />
+    <Compile Include="BOS\CustomerOutput.cs" />
+    <Compile Include="BOS\DepartmentOutput.cs" />
+    <Compile Include="BOS\EmpinfoLoginInput.cs" />
+    <Compile Include="BOS\EmpinfoOutput.cs" />
+    <Compile Include="BOS\EmpinfoPassword.cs" />
+    <Compile Include="BOS\EmpinfoQuery.cs" />
+    <Compile Include="BOS\MaterialInput.cs" />
+    <Compile Include="BOS\MaterialOutput.cs" />
+    <Compile Include="BOS\OrganizationOutput.cs" />
+    <Compile Include="BOS\ShiftGroupOutput.cs" />
+    <Compile Include="BOS\SupplierOutput.cs" />
+    <Compile Include="BOS\UserLoginInput.cs" />
+    <Compile Include="DecimalConverter.cs" />
+    <Compile Include="EPN\ExceptionRecordEntityOutput.cs" />
+    <Compile Include="EPN\ExceptionRecordEntityInput.cs" />
+    <Compile Include="EPN\ExceptionRecordSearchInput.cs" />
+    <Compile Include="EPN\ExceptionRecordInput.cs" />
+    <Compile Include="EPN\ExceptionRecordOutput.cs" />
+    <Compile Include="ERPBillInfoDto.cs" />
+    <Compile Include="ERPSourceBillEntryInfoDto.cs" />
+    <Compile Include="HttpResult.cs" />
+    <Compile Include="MDL\AuthorizeModuleListOutput.cs" />
+    <Compile Include="MDL\AuthorizeModuleOutput.cs" />
+    <Compile Include="MDL\AuthorizeOutput.cs" />
+    <Compile Include="MDL\AuthorizePermissionOutput.cs" />
+    <Compile Include="MDL\AuthorizeQuery.cs" />
+    <Compile Include="MDL\BaseDataOutput.cs" />
+    <Compile Include="MDL\TerminalFunOutput.cs" />
+    <Compile Include="MDL\TerminalOutput.cs" />
+    <Compile Include="MDL\TerminalProcessOutput.cs" />
+    <Compile Include="MESRecordEntryInfoDto.cs" />
+    <Compile Include="MESToERPBillSetDto.cs" />
+    <Compile Include="MQ\MQServerOutput.cs" />
+    <Compile Include="ObjectTypeOutput.cs" />
+    <Compile Include="PLN\WorkOrderOutput.cs" />
+    <Compile Include="PLN\WorkOrderFullOutput.cs" />
+    <Compile Include="PLN\WorkOrderInput.cs" />
+    <Compile Include="PLN\WorkOrderQuery.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PTM\LabelConfigOutput.cs" />
+    <Compile Include="PTM\LabelTemplateOutput.cs" />
+    <Compile Include="PTM\PrinterTypeOutput.cs" />
+    <Compile Include="PTM\PrintServerInput.cs" />
+    <Compile Include="PTM\PrintServerItemInput.cs" />
+    <Compile Include="PTM\PrintServerItemOutput.cs" />
+    <Compile Include="PTM\PrintServerOutput.cs" />
+    <Compile Include="PTM\RemotePrintInput.cs" />
+    <Compile Include="PTM\RemotePrintOutput.cs" />
+    <Compile Include="PTM\RemotePrintQuery.cs" />
+    <Compile Include="WMS\BarcodeDataDto.cs" />
+    <Compile Include="WMS\BarcodeEntityInput.cs" />
+    <Compile Include="WMS\PickNoticeInput .cs" />
+    <Compile Include="WMS\BarcodeInput.cs" />
+    <Compile Include="WMS\BarcodeOutput.cs" />
+    <Compile Include="WMS\InOutStockRecordInput.cs" />
+    <Compile Include="WMS\PRDPickMtrlInput.cs" />
+    <Compile Include="WMS\PRDPickMtrlOutput.cs" />
+    <Compile Include="WMS\STKInStockRecordInput.cs" />
+    <Compile Include="WMS\PURMRBRecordInput.cs" />
+    <Compile Include="WMS\PRDFeedMtrlRecordInput.cs" />
+    <Compile Include="WMS\PRDFeedMtrlRecordOutput.cs" />
+    <Compile Include="WMS\PRDReturnMtrlRecordInput.cs" />
+    <Compile Include="WMS\PRDReturnMtrlRecordOutput.cs" />
+    <Compile Include="WMS\SUBFeedMtrlRecordInput.cs" />
+    <Compile Include="WMS\SUBFeedMtrlRecordOutput.cs" />
+    <Compile Include="WMS\SUBPickMtrlRecordInput.cs" />
+    <Compile Include="WMS\SUBPickMtrlRecordOutput.cs" />
+    <Compile Include="WMS\SUBReturnMtrlRecordInput.cs" />
+    <Compile Include="WMS\SUBReturnMtrlRecordOutput.cs" />
+    <Compile Include="WMS\InventoryCheckRecordInput.cs" />
+    <Compile Include="WMS\ArrPackRecordInput.cs" />
+    <Compile Include="WMS\ArrPackRecordOutput.cs" />
+    <Compile Include="WMS\ArrivalNoticeInput.cs" />
+    <Compile Include="WMS\ArrivalNoticeOutput.cs" />
+    <Compile Include="WMS\AssembledInInput.cs" />
+    <Compile Include="WMS\AssembledInOutput.cs" />
+    <Compile Include="WMS\AssembledOutInput.cs" />
+    <Compile Include="WMS\AssembledOutOutput.cs" />
+    <Compile Include="WMS\CreateBarcodeInput.cs" />
+    <Compile Include="WMS\CreateBarcodeOutput.cs" />
+    <Compile Include="WMS\OtherInStockInput.cs" />
+    <Compile Include="WMS\OtherInStockOutput.cs" />
+    <Compile Include="WMS\OtherOutStockInput.cs" />
+    <Compile Include="WMS\OtherOutStockOutput.cs" />
+    <Compile Include="WMS\PRDFeedMtrlAppInput.cs" />
+    <Compile Include="WMS\PRDFeedMtrlAppOutput.cs" />
+    <Compile Include="WMS\PRDInStockInput.cs" />
+    <Compile Include="WMS\PRDInStockOutput.cs" />
+    <Compile Include="WMS\PickPlanInput.cs" />
+    <Compile Include="WMS\PickPlanOutput.cs" />
+    <Compile Include="WMS\PickRecordInput.cs" />
+    <Compile Include="WMS\PickRecordOutput.cs" />
+    <Compile Include="WMS\PickTaskInput.cs" />
+    <Compile Include="WMS\PickTaskOutput.cs" />
+    <Compile Include="WMS\SaleOutStockInput.cs" />
+    <Compile Include="WMS\SaleOutStockOutput.cs" />
+    <Compile Include="WMS\SaleReturnInput.cs" />
+    <Compile Include="WMS\SaleReturnOutput.cs" />
+    <Compile Include="WMS\SendPackRecordInput.cs" />
+    <Compile Include="WMS\SendPackRecordOutput.cs" />
+    <Compile Include="WMS\TransferDirectInput.cs" />
+    <Compile Include="WMS\TransferDirectOutput.cs" />
+    <Compile Include="WMS\TransferInInput.cs" />
+    <Compile Include="WMS\TransferInOutput.cs" />
+    <Compile Include="WMS\TransOutInput.cs" />
+    <Compile Include="WMS\TransOutOutput.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Zd.WMS.PGY.Core\Zd.WMS.PGY.Core.csproj">
+      <Project>{f9c8b6fa-c73c-4db8-913e-166cdc7d278c}</Project>
+      <Name>Zd.WMS.PGY.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

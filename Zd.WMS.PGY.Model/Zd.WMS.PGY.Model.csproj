@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8B04AD04-6408-4C13-9E1F-5803300DF4A7}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Zd.WMS.PGY.Model</RootNamespace>
+    <AssemblyName>Zd.WMS.PGY.Model</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\WebSite\bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Kingdee.BOS">
+      <HintPath>..\packages\Kingdee.BOS.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.App">
+      <HintPath>..\packages\Kingdee.BOS.App.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.App.Core">
+      <HintPath>..\packages\Kingdee.BOS.App.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.Contracts">
+      <HintPath>..\packages\Kingdee.BOS.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.Core">
+      <HintPath>..\packages\Kingdee.BOS.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.DataEntity">
+      <HintPath>..\packages\Kingdee.BOS.DataEntity.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.ServiceFacade.Common">
+      <HintPath>..\packages\Kingdee.BOS.ServiceFacade.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.ServiceFacade.KDServiceFx">
+      <HintPath>..\packages\Kingdee.BOS.ServiceFacade.KDServiceFx.dll</HintPath>
+    </Reference>
+    <Reference Include="Kingdee.BOS.ServiceHelper">
+      <HintPath>..\packages\Kingdee.BOS.ServiceHelper.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Base\BaseData.cs" />
+    <Compile Include="Base\Bill.cs" />
+    <Compile Include="Base\BillStatusConfig.cs" />
+    <Compile Include="Base\BillStatusConfigEntity.cs" />
+    <Compile Include="Base\Entry.cs" />
+    <Compile Include="Base\EnumItem.cs" />
+    <Compile Include="Base\ItemList.cs" />
+    <Compile Include="Base\K3CloudObject.cs" />
+    <Compile Include="Base\InOutStockRecord.cs" />
+    <Compile Include="Base\InOutStockRecordEntity.cs" />
+    <Compile Include="BOS\BD\BarcodeMainFile.cs" />
+    <Compile Include="BOS\OEM\Route.cs" />
+    <Compile Include="BOS\OEM\Process.cs" />
+    <Compile Include="BOS\OEM\Equipment.cs" />
+    <Compile Include="BOS\OEM\EqumCategory.cs" />
+    <Compile Include="BOS\BD\BatchMainFile.cs" />
+    <Compile Include="BOS\BD\BillType.cs" />
+    <Compile Include="BOS\BD\CustMatMappingView.cs" />
+    <Compile Include="BOS\BD\Customer.cs" />
+    <Compile Include="BOS\BD\Department.cs" />
+    <Compile Include="BOS\BD\Empinfo.cs" />
+    <Compile Include="BOS\BD\HRPost.cs" />
+    <Compile Include="BOS\BD\Material.cs" />
+    <Compile Include="BOS\BD\MaterialAuxPtyEntity.cs" />
+    <Compile Include="BOS\BD\MaterialGroup.cs" />
+    <Compile Include="BOS\BD\Organization.cs" />
+    <Compile Include="BOS\BD\PostEntity.cs" />
+    <Compile Include="BOS\BD\ShiftGroup.cs" />
+    <Compile Include="BOS\BD\Supplier.cs" />
+    <Compile Include="BOS\BD\Unit.cs" />
+    <Compile Include="BOS\BD\User.cs" />
+    <Compile Include="BOS\OEM\BOM.cs" />
+    <Compile Include="BOS\OEM\BOMItem.cs" />
+    <Compile Include="BOS\OEM\ENGShiftSlice.cs" />
+    <Compile Include="BOS\OEM\ENGShiftSliceItem.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanning.cs" />
+    <Compile Include="BOS\OEM\EqumCategoryEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanningEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanningEpEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanningMaterialEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanningParamEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationPlanningSubEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationReport.cs" />
+    <Compile Include="BOS\OEM\SFCOperationReportEntity.cs" />
+    <Compile Include="BOS\OEM\SFCOperationTransfer.cs" />
+    <Compile Include="BOS\SC\Inventory.cs" />
+    <Compile Include="BOS\SC\PURMRB.cs" />
+    <Compile Include="BOS\SC\PURMRBEntry.cs" />
+    <Compile Include="BOS\SC\PURReceiveBill.cs" />
+    <Compile Include="BOS\SC\PURReceiveBillBarcode.cs" />
+    <Compile Include="BOS\SC\PURReceiveBillEntity.cs" />
+    <Compile Include="BOS\SC\SALDeliveryNotice.cs" />
+    <Compile Include="BOS\SC\SaleOrder.cs" />
+    <Compile Include="BOS\SC\SaleOrderEntity.cs" />
+    <Compile Include="BOS\SC\SALOutStock.cs" />
+    <Compile Include="BOS\SC\SALReturnNotice.cs" />
+    <Compile Include="BOS\SC\SALReturnStock.cs" />
+    <Compile Include="BOS\SC\SALSaleOrder.cs" />
+    <Compile Include="BOS\SC\InspectBill.cs" />
+    <Compile Include="BOS\SC\SpInStock.cs" />
+    <Compile Include="BOS\SC\InspectBillEntity.cs" />
+    <Compile Include="BOS\SC\SpInStockEntity.cs" />
+    <Compile Include="BOS\SC\SpPickMtrl.cs" />
+    <Compile Include="BOS\SC\SpPickMtrlEntity.cs" />
+    <Compile Include="BOS\SC\SpReturnMtrl.cs" />
+    <Compile Include="BOS\SC\SpReturnMtrlEntity.cs" />
+    <Compile Include="BOS\SC\STKInStock.cs" />
+    <Compile Include="BOS\SC\STKInStockEntity.cs" />
+    <Compile Include="BOS\SC\STKMisDelivery.cs" />
+    <Compile Include="BOS\SC\STKMisDeliveryEntity.cs" />
+    <Compile Include="BOS\SC\STKOEMInStock.cs" />
+    <Compile Include="BOS\SC\STKStockCountGain.cs" />
+    <Compile Include="BOS\SC\STKStockCountGainEntry.cs" />
+    <Compile Include="BOS\SC\STKStockCountInput.cs" />
+    <Compile Include="BOS\SC\STKStockCountInputEntry.cs" />
+    <Compile Include="BOS\SC\STKStockCountLoss.cs" />
+    <Compile Include="BOS\SC\STKStockCountLossEntry.cs" />
+    <Compile Include="BOS\SC\STKTransferDirect.cs" />
+    <Compile Include="BOS\SC\STKTransferDirectEntity.cs" />
+    <Compile Include="BOS\SC\Stock.cs" />
+    <Compile Include="BOS\SC\StockLocVal.cs" />
+    <Compile Include="BOS\SC\StockStatus.cs" />
+    <Compile Include="EPN\ExceptionRecord.cs" />
+    <Compile Include="EPN\ExceptionRecordEntity.cs" />
+    <Compile Include="EPN\ExceptionEvent.cs" />
+    <Compile Include="MDL\EqumStatus.cs" />
+    <Compile Include="MDL\ProcessEpParam.cs" />
+    <Compile Include="MDL\EquipmentParam.cs" />
+    <Compile Include="MDL\EqumStatusEntity.cs" />
+    <Compile Include="MDL\ProcessEpParamSubM.cs" />
+    <Compile Include="MDL\ProcessEpParamSubP.cs" />
+    <Compile Include="MDL\ProcessEpParamSubE.cs" />
+    <Compile Include="MDL\ProcessEpParamEntity.cs" />
+    <Compile Include="MDL\TerminalProcessEntity.cs" />
+    <Compile Include="MDL\TerminalFun.cs" />
+    <Compile Include="MDL\Terminal.cs" />
+    <Compile Include="MDL\TerminalEntity.cs" />
+    <Compile Include="MNT\Packaging.cs" />
+    <Compile Include="MNT\PackagingEntity.cs" />
+    <Compile Include="MNT\SingleBarcodeRule.cs" />
+    <Compile Include="MNT\BadReasonType.cs" />
+    <Compile Include="MNT\CuBarcodeLinkRecord.cs" />
+    <Compile Include="MNT\CuBarcodeLinkRecordEntity.cs" />
+    <Compile Include="MNT\PackageRecord.cs" />
+    <Compile Include="MNT\PackageRecordEntity.cs" />
+    <Compile Include="MNT\ReportRecord.cs" />
+    <Compile Include="MNT\ReportRecordBarcode.cs" />
+    <Compile Include="MNT\ReportRecordExpend.cs" />
+    <Compile Include="MNT\ReportRecordEmployee.cs" />
+    <Compile Include="MNT\ReportRecordReason.cs" />
+    <Compile Include="MNT\ReportRecordEntity.cs" />
+    <Compile Include="MNT\RouteParamRecord.cs" />
+    <Compile Include="MNT\RouteParamRecordEntity.cs" />
+    <Compile Include="MNT\BadReason.cs" />
+    <Compile Include="MNT\TurnoverBarcode.cs" />
+    <Compile Include="MNT\TurnoverBarcodeLink.cs" />
+    <Compile Include="MNT\SingleBarcodeRuleEntity.cs" />
+    <Compile Include="MNT\TurnoverBarcodeLinkEntity.cs" />
+    <Compile Include="MNT\WorkFeeding.cs" />
+    <Compile Include="MNT\WorkFeedingEntity.cs" />
+    <Compile Include="MQ\MQServer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PTM\LabelConfig.cs" />
+    <Compile Include="PTM\LabelTemplate.cs" />
+    <Compile Include="PTM\PrinterType.cs" />
+    <Compile Include="PTM\PrintServer.cs" />
+    <Compile Include="PTM\PrintServerEntity.cs" />
+    <Compile Include="PTM\RemotePrint.cs" />
+    <Compile Include="WMS\PickNotice.cs" />
+    <Compile Include="WMS\PickNoticeEntity.cs" />
+    <Compile Include="WMS\BarcodeEntity.cs" />
+    <Compile Include="WMS\Barcode.cs" />
+    <Compile Include="WMS\PRDPickMtrl.cs" />
+    <Compile Include="WMS\PRDPickMtrlEntity.cs" />
+    <Compile Include="WMS\STKInStockRecord.cs" />
+    <Compile Include="WMS\STKInStockRecordEntity.cs" />
+    <Compile Include="WMS\PURMRBRecord.cs" />
+    <Compile Include="WMS\PURMRBRecordEntity.cs" />
+    <Compile Include="WMS\PRDReturnApp.cs" />
+    <Compile Include="WMS\PRDReturnAppEntity.cs" />
+    <Compile Include="WMS\PRDFeedMtrlRecord.cs" />
+    <Compile Include="WMS\PRDFeedMtrlRecordEntity.cs" />
+    <Compile Include="WMS\PRDReturnMtrlRecord.cs" />
+    <Compile Include="WMS\PRDReturnMtrlRecordEntity.cs" />
+    <Compile Include="WMS\SUBFeedMtrlRecord.cs" />
+    <Compile Include="WMS\SUBFeedMtrlRecordEntity.cs" />
+    <Compile Include="WMS\SUBPickMtrlRecord.cs" />
+    <Compile Include="WMS\SUBPickMtrlRecordEntity.cs" />
+    <Compile Include="WMS\SUBReturnMtrlRecord.cs" />
+    <Compile Include="WMS\SUBReturnMtrlRecordEntity.cs" />
+    <Compile Include="WMS\InventoryCheckRecord.cs" />
+    <Compile Include="WMS\InventoryCheckRecordEntity.cs" />
+    <Compile Include="WMS\InventoryCheckRecordMaterialEntity.cs" />
+    <Compile Include="WMS\ArrPackRecord.cs" />
+    <Compile Include="WMS\ArrPackRecordEntity.cs" />
+    <Compile Include="WMS\ArrivalNotice.cs" />
+    <Compile Include="WMS\ArrivalNoticeEntity.cs" />
+    <Compile Include="WMS\AssembledIn.cs" />
+    <Compile Include="WMS\AssembledInEntity.cs" />
+    <Compile Include="WMS\AssembledOut.cs" />
+    <Compile Include="WMS\AssembledOutEntity.cs" />
+    <Compile Include="WMS\CreateBarcode.cs" />
+    <Compile Include="WMS\CreateBarcodeEntity.cs" />
+    <Compile Include="WMS\OtherInStock.cs" />
+    <Compile Include="WMS\OtherInStockEntity.cs" />
+    <Compile Include="WMS\OtherOutStock.cs" />
+    <Compile Include="WMS\OtherOutStockEntity.cs" />
+    <Compile Include="WMS\PRDFeedMtrlApp.cs" />
+    <Compile Include="WMS\PRDFeedMtrlAppEntity.cs" />
+    <Compile Include="WMS\PRDInStock.cs" />
+    <Compile Include="WMS\PRDInStockEntity.cs" />
+    <Compile Include="WMS\PickPlan.cs" />
+    <Compile Include="WMS\PickPlanEntity.cs" />
+    <Compile Include="WMS\PickRecord.cs" />
+    <Compile Include="WMS\PickRecordEntity.cs" />
+    <Compile Include="WMS\PickTask.cs" />
+    <Compile Include="WMS\PickTaskEntity.cs" />
+    <Compile Include="WMS\SaleOutStock.cs" />
+    <Compile Include="WMS\SaleOutStockEntity.cs" />
+    <Compile Include="WMS\SaleReturn.cs" />
+    <Compile Include="WMS\SaleReturnEntity.cs" />
+    <Compile Include="WMS\SendPackRecord.cs" />
+    <Compile Include="WMS\SendPackRecordEntity.cs" />
+    <Compile Include="WMS\TransferDirect.cs" />
+    <Compile Include="WMS\TransferDirectEntity.cs" />
+    <Compile Include="WMS\TransferIn.cs" />
+    <Compile Include="WMS\TransferInEntity.cs" />
+    <Compile Include="WMS\TransOut.cs" />
+    <Compile Include="WMS\TransOutEntity.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Zd.WMS.PGY.Core\Zd.WMS.PGY.Core.csproj">
+      <Project>{f9c8b6fa-c73c-4db8-913e-166cdc7d278c}</Project>
+      <Name>Zd.WMS.PGY.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Zd.WMS.PGY.Util\Zd.WMS.PGY.Util.csproj">
+      <Project>{fa3f9aa8-5b87-472b-8f7d-541753f9d7d6}</Project>
+      <Name>Zd.WMS.PGY.Util</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

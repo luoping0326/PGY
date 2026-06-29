@@ -1,0 +1,6 @@
+C:\Program Files (x86)\Kingdee\K3Cloud\WebSite\bin\Zd.WMS.PGY.Core.dll
+C:\Program Files (x86)\Kingdee\K3Cloud\WebSite\bin\Zd.WMS.PGY.Core.pdb
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Core\obj\Debug\Zd.WMS.PGY.Core.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Core\obj\Debug\Zd.WMS.PGY.Core.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Core\obj\Debug\Zd.WMS.PGY.Core.dll
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Core\obj\Debug\Zd.WMS.PGY.Core.pdb

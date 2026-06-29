@@ -1,0 +1,8 @@
+C:\Program Files (x86)\Kingdee\K3Cloud\WebSite\bin\Api.json
+C:\Program Files (x86)\Kingdee\K3Cloud\WebSite\bin\Zd.WMS.PGY.Model.dll
+C:\Program Files (x86)\Kingdee\K3Cloud\WebSite\bin\Zd.WMS.PGY.Model.pdb
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Model\obj\Debug\Zd.WMS.PGY.Model.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Model\obj\Debug\Zd.WMS.PGY.Model.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Model\obj\Debug\Zd.WMS.P.0D533FDB.Up2Date
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Model\obj\Debug\Zd.WMS.PGY.Model.dll
+C:\Program Files (x86)\Kingdee\K3Cloud\Zd.WMS.PGY\Zd.WMS.PGY.Model\obj\Debug\Zd.WMS.PGY.Model.pdb
